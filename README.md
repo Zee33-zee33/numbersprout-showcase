@@ -5,13 +5,13 @@
 
 <img src="https://numbersprout.vercel.app/brand.png" alt="NumberSprout, Math grows with you" width="640">
 
-NumberSprout is an interactive math learning garden from **Inshan Studios**. It turns everyday practice into short, personalized adventures, with a friendly sprout named Pip, a collectible stickerbook, and challenges that adjust to the learner.
+NumberSprout is an interactive math learning garden from **Inshan Studios**. It turns everyday practice into short, personalized adventures, with a friendly sprout named Nori, a collectible stickerbook, and challenges that adjust to the learner.
 
 ## A learning adventure, one puzzle at a time
 
 | Start | Practice | Grow |
 | :--- | :--- | :--- |
-| Pick your learner profile. Try the optional starting-level quiz or choose a challenge. | Solve short rounds at a comfortable pace. Use hints, revisit tricky questions, and explore new skills. | Watch Pip grow through five stages, unlock accessories, and collect 22 achievement stickers. |
+| Pick your learner profile. Try the optional starting-level quiz or choose a challenge. | Solve short rounds at a comfortable pace. Use hints, revisit tricky questions, and explore new skills. | Watch Nori grow through five stages, unlock accessories, and collect 22 achievement stickers. |
 
 ## The math explorer's map
 
@@ -23,11 +23,11 @@ NumberSprout is an interactive math learning garden from **Inshan Studios**. It 
 
 Fifteen topic areas adapt independently as learners practice. Rounds can contain 5, 10 or 20 puzzles, and the optional arithmetic starting-level quiz helps suggest a comfortable starting point. Learners can adjust their own challenge settings rather than being locked to a school grade.
 
-## Meet Pip
+## Meet Nori
 
-<img src="https://numbersprout.vercel.app/pip.webp" alt="Pip, the friendly NumberSprout companion" width="180">
+<img src="https://numbersprout.vercel.app/nori.webp" alt="Nori, the friendly NumberSprout companion" width="180">
 
-Pip accompanies learners through their math adventure. Growth stages, accessories, backdrops, and achievement stickers make progress visible without comparing learners against one another.
+Nori accompanies learners through their math adventure. Growth stages, accessories, backdrops, and achievement stickers make progress visible without comparing learners against one another.
 
 ## Made for families
 
